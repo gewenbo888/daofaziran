@@ -1,0 +1,150 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Spectral:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Noto+Serif+SC:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap");
+
+:root {
+  --bg:        #0b0a08;
+  --bg-soft:   #14120e;
+  --surface:   #18150f;
+  --line:      #2a251a;
+  --line-soft: #1d1a14;
+  --ink:       #ece5d2;
+  --ink-dim:   #a89d83;
+  --ink-mute:  #6e6552;
+  --cinnabar:  #c83b2a;
+  --cinnabar-soft: #8a2818;
+  --jade:      #6f9c83;
+  --cobalt:    #3a4b78;
+  --gold:      #c9a35a;
+  --void:      #2a1f3d;
+}
+
+* { box-sizing: border-box; }
+html, body { background: var(--bg); color: var(--ink); }
+body {
+  font-family: "Spectral", Georgia, serif;
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  background-image:
+    radial-gradient(1200px 600px at 20% 0%, rgba(200, 59, 42, 0.05), transparent 70%),
+    radial-gradient(900px 500px at 90% 30%, rgba(58, 75, 120, 0.04), transparent 70%);
+  background-attachment: fixed;
+}
+
+::selection { background: rgba(200, 59, 42, 0.35); color: #fff; }
+
+.font-display { font-family: "Cormorant Garamond", Georgia, serif; }
+.font-zh { font-family: "Noto Serif SC", "Source Han Serif SC", serif; }
+.font-mono { font-family: "JetBrains Mono", ui-monospace, monospace; }
+
+a { color: inherit; text-decoration: none; }
+a.hover-cinnabar:hover { color: var(--cinnabar); }
+
+/* Hairline horizontal rule */
+.rule {
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--line) 20%, var(--line) 80%, transparent);
+  border: 0;
+}
+.rule-soft {
+  height: 1px;
+  background: var(--line-soft);
+  border: 0;
+}
+
+/* Seal: vermillion square with white character — evokes classical chop */
+.seal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--cinnabar);
+  color: #fff8e7;
+  font-family: "Noto Serif SC", serif;
+  font-weight: 700;
+}
+
+.eyebrow {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  color: var(--ink-mute);
+  text-transform: lowercase;
+}
+
+.h1 { font-family: "Cormorant Garamond", serif; font-weight: 500; font-size: clamp(2.4rem, 5vw, 4.4rem); line-height: 1.05; letter-spacing: -0.01em; }
+.h2 { font-family: "Cormorant Garamond", serif; font-weight: 500; font-size: clamp(1.8rem, 3.4vw, 2.6rem); line-height: 1.15; }
+.h3 { font-family: "Cormorant Garamond", serif; font-weight: 500; font-size: 1.5rem; line-height: 1.2; }
+
+.lead {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 400;
+  font-style: italic;
+  font-size: clamp(1.15rem, 1.6vw, 1.4rem);
+  color: var(--ink-dim);
+  line-height: 1.5;
+}
+
+.zh-head { font-family: "Noto Serif SC", serif; font-weight: 600; }
+.zh-body { font-family: "Noto Serif SC", serif; font-weight: 400; line-height: 1.85; }
+
+/* Plane-specific accents (used in cards and detail pages) */
+.plane-ren    { --accent: #c83b2a; --accent-soft: rgba(200, 59, 42, 0.15); }
+.plane-di     { --accent: #6f9c83; --accent-soft: rgba(111, 156, 131, 0.15); }
+.plane-tian   { --accent: #3a4b78; --accent-soft: rgba(58, 75, 120, 0.18); }
+.plane-dao    { --accent: #c9a35a; --accent-soft: rgba(201, 163, 90, 0.13); }
+.plane-ziran  { --accent: #7a4d8e; --accent-soft: rgba(122, 77, 142, 0.18); }
+
+.plane-accent { color: var(--accent); }
+.plane-bar {
+  width: 28px; height: 2px;
+  background: var(--accent);
+  display: inline-block;
+}
+
+/* Card */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  transition: border-color 200ms ease, transform 200ms ease;
+}
+.card:hover {
+  border-color: var(--accent, var(--line));
+  transform: translateY(-2px);
+}
+
+/* Smooth fade-in */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.fade-up { animation: fadeUp 700ms ease both; }
+.fade-up-2 { animation: fadeUp 700ms ease 120ms both; }
+.fade-up-3 { animation: fadeUp 700ms ease 240ms both; }
+.fade-up-4 { animation: fadeUp 700ms ease 360ms both; }
+
+/* Vertical writing for occasional flourish */
+.tategaki {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+}
+
+/* Subtle parchment texture overlay */
+.parchment::before {
+  content: "";
+  position: fixed; inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(rgba(255, 245, 220, 0.02) 1px, transparent 1px);
+  background-size: 3px 3px;
+  mix-blend-mode: screen;
+  z-index: 1;
+}
+
+/* Visible only when language is active */
+html.lang-en .zh-only { display: none; }
+html.lang-zh .en-only { display: none; }
