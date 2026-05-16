@@ -35,6 +35,7 @@ export const metadata: Metadata = {
     languages: { en: "/", "zh-CN": "/", "x-default": "/" },
   },
   openGraph: {
+    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "Dao Fa Ziran · 道法自然 — The Five Planes" }],
     title: "Dao Fa Ziran · 道法自然 — The Five Planes of Reality",
     description:
       "Man follows Earth · Earth follows Heaven · Heaven follows Tao · Tao follows Nature. Five planes, five theories, twenty-five centuries of thinkers — one map.",
@@ -45,6 +46,7 @@ export const metadata: Metadata = {
     alternateLocale: ["zh_CN"],
   },
   twitter: {
+    images: ["/twitter-image.png"],
     card: "summary_large_image",
     title: "Dao Fa Ziran · 道法自然",
     description:
