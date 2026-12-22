@@ -252,6 +252,80 @@ export default function Home() {
           </p>
         </div>
       </section>
+
+      <hr className="rule my-16" />
+
+      {/* Sovereign Monetization Funnel */}
+      <section className="py-8">
+        <div className="card p-6 md:p-8" style={{ borderColor: "var(--cinnabar)" }}>
+          <div className="eyebrow mb-2">
+            <span className="en-only">sovereign infrastructure · 0% platform fee</span>
+            <span className="zh-only font-zh">主权基础设施 · 零中介抽成</span>
+          </div>
+          <h2 className="h2 mb-3" style={{ color: "var(--ink)" }}>
+            <span className="en-only">Own Your Systems, Code &amp; Revenue Rails</span>
+            <span className="zh-only font-zh">掌控你的系统、代码与现金流管道</span>
+          </h2>
+          <p className="text-[14px] leading-[1.75] max-w-[74ch] mb-6" style={{ color: "var(--ink-dim)" }}>
+            <span className="en-only">
+              Platform fees cost solo founders 10%-30% plus 40 hours of billing glue, so after 180 tests we built the 180,000-word Reality Sovereignty bundle ($29) and 79-tool Sovereign AI Hub ($59 vs $1,663 — save $1,604 across 77 kits) with 0%-fee USDC/USDT, PayPal &amp; WeChat/Alipay checkout.
+            </span>
+            <span className="zh-only font-zh">
+              别再被平台抽走 10%-30% 佣金和浪费数十小时踩坑：经过 180 次以上真实环境验证，18万字《现实主权》典藏版 ($29/¥99) 与 79 工具 Sovereign AI 77件套源码 ($59 对比单买 $1,663 立省 $1,604) 支持 5链 USDC/USDT、PayPal 与微信支付宝 0 抽成秒发，所以独立开发者能直接掌控现金流。
+            </span>
+          </p>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <a
+              href="https://psyverse.fun/pay?src=daofaziran"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="card p-5 block plane-dao"
+            >
+              <div className="eyebrow mb-1">
+                <span className="en-only">FLAGSHIP TREATISE · $29 / ¥99</span>
+                <span className="zh-only font-zh">旗舰著作 · ¥99 / $29</span>
+              </div>
+              <div className="font-display text-lg mb-1" style={{ color: "var(--ink)" }}>
+                <span className="en-only">Reality Sovereignty Digital Edition →</span>
+                <span className="zh-only font-zh">《现实主权》五卷本数字自贩机 →</span>
+              </div>
+              <p className="text-[13px]" style={{ color: "var(--ink-dim)" }}>
+                <span className="en-only">94-page vector PDF + offline Web-Book + Obsidian bi-directional vault.</span>
+                <span className="zh-only font-zh">94 页精排矢量 PDF + 离线交互 Web-Book + Obsidian 双链知识库。</span>
+              </p>
+            </a>
+            <a
+              href="https://sovereign-ai.psyverse.fun/?src=daofaziran"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="card p-5 block plane-ren"
+            >
+              <div className="eyebrow mb-1">
+                <span className="en-only">PRODUCTION BUNDLE · $59 VS $1,663</span>
+                <span className="zh-only font-zh">生产源码合辑 · $59 对比 $1,663</span>
+              </div>
+              <div className="font-display text-lg mb-1" style={{ color: "var(--ink)" }}>
+                <span className="en-only">Sovereign AI Hub (79 Tools · 77 Kits) →</span>
+                <span className="zh-only font-zh">Sovereign AI Hub（79 工具 · 77 源码包）→</span>
+              </div>
+              <p className="text-[13px]" style={{ color: "var(--ink-dim)" }}>
+                <span className="en-only">79 live Base USDC x402 APIs &amp; MCP endpoints plus 77 self-hosted kits.</span>
+                <span className="zh-only font-zh">79 款在线 Base USDC x402 API &amp; MCP 端点 + 77 套自托管源码包。</span>
+              </p>
+            </a>
+          </div>
+          <div className="mt-5 flex flex-wrap gap-6 font-mono text-xs" style={{ color: "var(--ink-mute)" }}>
+            <a href="https://ai-for-money.psyverse.fun/?src=daofaziran" target="_blank" rel="noopener noreferrer" className="hover-cinnabar">
+              <span className="en-only">AI for Money Playbooks ↗</span>
+              <span className="zh-only font-zh">AI 搞钱实战配方库 ↗</span>
+            </a>
+            <a href="https://psyverse.fun/payment?src=daofaziran" target="_blank" rel="noopener noreferrer" className="hover-cinnabar">
+              <span className="en-only">Official Settlement (WeChat · Alipay · USDC · PayPal) ↗</span>
+              <span className="zh-only font-zh">官方收款通道（微信 · 支付宝 · USDC · PayPal）↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }
