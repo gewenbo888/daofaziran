@@ -45,8 +45,8 @@ export function Footer() {
           <ul className="space-y-1">
             <li><a href="https://psyverse.fun" className="hover-cinnabar">psyverse.fun</a></li>
             <li><a href="https://psyverse.fun/pay?src=daofaziran&sku=master" className="hover-cinnabar">《现实主权》数字自贩机 ($29/$49)</a></li>
-            <li><a href="https://psyverse.fun/pay?src=daofaziran&sku=sovereign-ai#arsenal" className="hover-cinnabar">83 Tools · 81 AI Kits ($59)</a></li>
-            <li><a href="https://sovereign-ai.psyverse.fun/?src=daofaziran" className="hover-cinnabar">sovereign-ai · 83 工具总站</a></li>
+            <li><a href="https://psyverse.fun/pay?src=daofaziran&sku=sovereign-ai#arsenal" className="hover-cinnabar">130 Tools · 128 AI Kits ($59)</a></li>
+            <li><a href="https://sovereign-ai.psyverse.fun/?src=daofaziran" className="hover-cinnabar">sovereign-ai · 130 工具总站</a></li>
             <li><a href="https://five-worlds.psyverse.fun" className="hover-cinnabar">five-worlds · 五世界</a></li>
             <li><a href="https://five-challenges.psyverse.fun" className="hover-cinnabar">five-challenges · 五挑战</a></li>
           </ul>

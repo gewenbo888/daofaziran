@@ -268,10 +268,10 @@ export default function Home() {
           </h2>
           <p className="text-[14px] leading-[1.75] max-w-[74ch] mb-6" style={{ color: "var(--ink-dim)" }}>
             <span className="en-only">
-              Platform fees cost solo founders 10%-30% plus 40 hours of billing glue, so after 180 tests we built the 180,000-word Reality Sovereignty bundle ($29) and 83-tool Sovereign AI Hub ($59 vs $1,739 — save $1,680 across 81 kits) with 0%-fee USDC/USDT, PayPal &amp; WeChat/Alipay checkout.
+              Platform fees cost solo founders 10%-30% plus 40 hours of billing glue, so after 180 tests we built the 180,000-word Reality Sovereignty bundle ($29) and 130-tool Sovereign AI Hub ($59 vs $2,632 — save $2,573 across 128 kits) with 0%-fee USDC/USDT, PayPal &amp; WeChat/Alipay checkout.
             </span>
             <span className="zh-only font-zh">
-              别再被平台抽走 10%-30% 佣金和浪费数十小时踩坑：经过 180 次以上真实环境验证，18万字《现实主权》典藏版 ($29/¥99) 与 83 工具 Sovereign AI 81件套源码 ($59 对比单买 $1,739 立省 $1,680) 支持 5链 USDC/USDT、PayPal 与微信支付宝 0 抽成秒发，所以独立开发者能直接掌控现金流。
+              别再被平台抽走 10%-30% 佣金和浪费数十小时踩坑：经过 180 次以上真实环境验证，18万字《现实主权》典藏版 ($29/¥99) 与 130 工具 Sovereign AI 128件套源码 ($59 对比单买 $2,632 立省 $2,573) 支持 5链 USDC/USDT、PayPal 与微信支付宝 0 抽成秒发，所以独立开发者能直接掌控现金流。
             </span>
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -301,23 +301,27 @@ export default function Home() {
               className="card p-5 block plane-ren"
             >
               <div className="eyebrow mb-1">
-                <span className="en-only">PRODUCTION BUNDLE · $59 VS $1,739</span>
-                <span className="zh-only font-zh">生产源码合辑 · $59 对比 $1,739</span>
+                <span className="en-only">PRODUCTION BUNDLE · $59 VS $2,632</span>
+                <span className="zh-only font-zh">生产源码合辑 · $59 对比 $2,632</span>
               </div>
               <div className="font-display text-lg mb-1" style={{ color: "var(--ink)" }}>
-                <span className="en-only">Sovereign AI Hub (83 Tools · 81 Kits) →</span>
-                <span className="zh-only font-zh">Sovereign AI Hub（83 工具 · 81 源码包）→</span>
+                <span className="en-only">Sovereign AI Hub (130 Tools · 128 Kits) →</span>
+                <span className="zh-only font-zh">Sovereign AI Hub（130 工具 · 128 源码包）→</span>
               </div>
               <p className="text-[13px]" style={{ color: "var(--ink-dim)" }}>
-                <span className="en-only">83 live Base USDC x402 APIs &amp; MCP endpoints plus 81 self-hosted kits.</span>
-                <span className="zh-only font-zh">83 款在线 Base USDC x402 API &amp; MCP 端点 + 81 套自托管源码包。</span>
+                <span className="en-only">130 live Base USDC x402 APIs &amp; MCP endpoints plus 128 self-hosted kits.</span>
+                <span className="zh-only font-zh">130 款在线 Base USDC x402 API &amp; MCP 端点 + 128 套自托管源码包。</span>
               </p>
             </a>
           </div>
           <div className="mt-5 flex flex-wrap gap-6 font-mono text-xs" style={{ color: "var(--ink-mute)" }}>
+            <a href="https://sovereign-ai.psyverse.fun/?src=daofaziran&tier=starter#bundle-checkout" target="_blank" rel="noopener noreferrer" className="hover-cinnabar">
+              <span className="en-only">Start Small: $9 Top-5 Starter Pack ↗</span>
+              <span className="zh-only font-zh">$9 核心 5 件套体验包 ↗</span>
+            </a>
             <a href="https://sovereign-ai.psyverse.fun/?src=daofaziran" target="_blank" rel="noopener noreferrer" className="hover-cinnabar">
-              <span className="en-only">83 Live MCP/x402 Tools ↗</span>
-              <span className="zh-only font-zh">83 款在线 MCP/x402 工具 ↗</span>
+              <span className="en-only">130 Live MCP/x402 Tools ↗</span>
+              <span className="zh-only font-zh">130 款在线 MCP/x402 工具 ↗</span>
             </a>
             <a href="https://ai-for-money.psyverse.fun/?src=daofaziran" target="_blank" rel="noopener noreferrer" className="hover-cinnabar">
               <span className="en-only">AI for Money Playbooks ↗</span>
